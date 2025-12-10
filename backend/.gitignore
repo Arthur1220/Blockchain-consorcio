@@ -1,0 +1,43 @@
+# --- Binários e Compilação ---
+/bin/
+/dist/
+main
+consorcio-api
+*.exe
+*.test
+*.out
+
+# --- Segurança (CRÍTICO) ---
+# Jamais envie suas chaves privadas e senhas para o Git
+.env
+.env.local
+.env.*.local
+
+# --- IDEs e Sistema Operacional ---
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+
+# --- Logs ---
+*.log
+npm-debug.log*
+
+# --- Go Modules ---
+# Ignorar pasta vendor se você não estiver usando "go mod vendor"
+vendor/
+
+# --- Relatórios de Teste ---
+coverage.txt
+profile.out
+
+# --- Blockchain / Hardhat ---
+# Ignorar artefatos de compilação do Solidity (são gerados automaticamente)
+/contract/artifacts/
+/contract/cache/
+/contract/node_modules/
+/contract/typechain-types/
+
+# --- Docker (Opcional, se gerar volumes locais na pasta) ---
+postgres_data/
